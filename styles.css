@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Roboto,sans-serif;background:#f3f1ea;color:#222;font-size:16px}
+header{position:sticky;top:0;background:#2f5d34;color:#fff;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+#title{font-weight:700;font-size:18px}#sub{font-size:13px;opacity:.85}
+main{padding:12px 12px 90px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#fff;border-top:1px solid #ccc;padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;padding:14px 4px;border:0;background:none;font-size:15px;color:#555}
+nav button.on{color:#2f5d34;font-weight:700;border-top:3px solid #2f5d34}
+.card{background:#fff;border-radius:10px;padding:12px;margin-bottom:10px;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+h2{font-size:17px;margin:6px 0 10px}h3{font-size:15px;margin:12px 0 6px;color:#2f5d34}
+.alert{border-left:5px solid #c0392b}.alert.warn{border-left-color:#e67e22}.alert.ok{border-left-color:#27ae60}.alert.info{border-left-color:#2980b9}
+.row{display:flex;justify-content:space-between;gap:8px;padding:4px 0;border-bottom:1px solid #eee}
+.row:last-child{border-bottom:0}.row span:last-child{text-align:right;font-weight:600}
+.muted{color:#777;font-size:13px}
+.big{font-size:22px;font-weight:700}
+.btn{display:block;width:100%;padding:14px;margin:8px 0;border:0;border-radius:8px;background:#2f5d34;color:#fff;font-size:16px;text-align:center;text-decoration:none}
+.btn.sec{background:#e3e7df;color:#2f5d34}.btn.del{background:#fbeaea;color:#c0392b}
+.btn.sm{display:inline-block;width:auto;padding:6px 10px;margin:4px 0;font-size:14px}
+label{display:block;margin:10px 0 4px;font-size:14px;color:#444}
+input,select,textarea{width:100%;padding:11px;font-size:16px;border:1px solid #bbb;border-radius:8px;background:#fff}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.chk{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #eee}
+.chk input{width:22px;height:22px}
+.tag{display:inline-block;padding:2px 8px;border-radius:10px;font-size:12px;background:#eee;margin-left:4px}
+.tag.Activo{background:#dff3e3;color:#1e7b34}.tag.Vendido{background:#e3ecf7;color:#2366a8}.tag.Perdida{background:#f7e3e3;color:#a82323}
+.est{background:#fff6c7}
+.calc{background:#eef5ee;padding:10px;border-radius:8px;margin-top:8px;font-weight:600}
+.list-item{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.x{border:0;background:none;color:#c0392b;font-size:20px;padding:4px 8px}
+#toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%);background:#333;color:#fff;padding:10px 16px;border-radius:20px;display:none;z-index:10;max-width:90%}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:5px;border-bottom:1px solid #eee;text-align:left}
